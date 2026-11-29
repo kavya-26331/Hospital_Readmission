@@ -1,0 +1,28 @@
+# Data processing
+numpy
+pandas
+
+# Machine Learning
+scikit-learn
+lightgbm
+joblib
+
+# Backend - FastAPI
+fastapi
+uvicorn
+SQLAlchemy>=2.0
+psycopg[binary]>=3.2
+python-dotenv
+
+# Frontend - Streamlit
+streamlit
+streamlit-autorefresh
+requests
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# API validation
+pydantic

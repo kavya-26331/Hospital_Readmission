@@ -1,0 +1,21 @@
+[
+    "age",
+    "gender",
+    "insurance_type",
+    "diagnosis_code",
+    "diagnosis_name",
+    "ward",
+    "physician_id",
+    "length_of_stay",
+    "discharge_disposition",
+    "severity_score",
+    "total_charges",
+    "visit_number",
+    "frequent_visitor",
+    "visit_group",
+    "age_group",
+    "severity_los_interaction",
+    "charges_per_day",
+    "admission_month",
+    "admission_dayofweek"
+]
