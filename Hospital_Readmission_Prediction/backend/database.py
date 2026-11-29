@@ -48,13 +48,13 @@ def build_database_url():
         )
 
     return URL.create(
-        "postgresql+psycopg2",
-        username=user,
-        password=password,
-        host=host,
-        port=int(port),
-        database=database,
-    )
+    "postgresql+psycopg",
+    username=user,
+    password=password,
+    host=host,
+    port=int(port),
+    database=database,
+)
 
 
 DATABASE_URL = build_database_url()
